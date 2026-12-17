@@ -6,7 +6,7 @@ DSH（DeepSeek Harness）插件：在本机配置好可运维的 SSH 服务器�
 本 README 侧重**怎么用**：安装、添加服务器、让 agent 执行、看懂审批与审计、调整配置。
 设计细节（数据模型、实现取舍）见 [`docs/design.md`](./docs/design.md)。
 
-- 运行环境：DSH `>=0.1.0-rc.6 <0.3.0`，Node `^22.19.0 || >=24.0.0`
+- 运行环境：DSH `>=0.1.0-rc.6 <0.4.0`，Node `^22.19.0 || >=24.0.0`
 - 插件形态：Host 半（`srv_*` 工具、连接池、策略、审计）+ Client 半（侧边栏「服务器」面板与设置页）
 - 数据目录：`$DSH_HOME/server-connector/`（`$DSH_HOME` 默认 `~/.dsh`）
 

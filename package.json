@@ -1,6 +1,6 @@
 {
   "name": "dsh-server-connector",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "DSH plugin: SSH execution for servers configured on this machine, with a built-in high-risk command policy (block / confirm / allow).",
   "type": "module",
   "main": "lib/index.js",
@@ -23,11 +23,12 @@
   ],
   "icon": "./icon.svg",
   "engines": {
-    "node": "^22.19.0 || >=24.0.0"
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": ">=0.1.0-rc.6 <0.4.0"
   },
   "dsh": {
     "engines": {
-      "dsh": ">=0.1.0-rc.6 <0.3.0"
+      "dsh": ">=0.1.0-rc.6 <0.4.0"
     },
     "bundle": {
       "patch": "./cordis.patch.yml"
@@ -55,12 +56,12 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.5",
-    "@deepseek-ai/dsh-tools": ">=0.1.0-rc.6 <0.3.0",
-    "@deepseek-ai/dsh-system-prompt": ">=0.1.0-rc.6 <0.3.0",
-    "@deepseek-ai/dsh-user-approval": ">=0.1.0-rc.6 <0.3.0",
-    "@deepseek-ai/dsh-jobs": ">=0.1.0-rc.6 <0.3.0",
-    "@deepseek-ai/dsh-credentials": ">=0.1.0-rc.6 <0.3.0",
-    "@deepseek-ai/dsh-host-webserver": ">=0.1.0-rc.6 <0.3.0"
+    "@deepseek-ai/dsh-tools": ">=0.1.0-rc.6 <0.4.0",
+    "@deepseek-ai/dsh-system-prompt": ">=0.1.0-rc.6 <0.4.0",
+    "@deepseek-ai/dsh-user-approval": ">=0.1.0-rc.6 <0.4.0",
+    "@deepseek-ai/dsh-jobs": ">=0.1.0-rc.6 <0.4.0",
+    "@deepseek-ai/dsh-credentials": ">=0.1.0-rc.6 <0.4.0",
+    "@deepseek-ai/dsh-host-webserver": ">=0.1.0-rc.6 <0.4.0"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/dsh-user-approval": {
